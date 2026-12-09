@@ -4,7 +4,7 @@ Contributors: jessicamgoddard
 
 Tags: alleyinteractive, wp-search-by-url
 
-Stable tag: 0.0.0
+Stable tag: 0.1.0
 
 Requires at least: 6.5
 

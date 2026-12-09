@@ -3,7 +3,7 @@
  * Plugin Name: Search By URL
  * Plugin URI: https://github.com/alleyinteractive/wp-search-by-url
  * Description: Support searching for content by URL in the WordPress REST search endpoint.
- * Version: 0.0.0
+ * Version: 0.1.0
  * Author: Jessica Goddard
  * Author URI: https://github.com/alleyinteractive/wp-search-by-url
  * Requires at least: 6.5
