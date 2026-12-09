@@ -7,7 +7,7 @@
  * Author: Jessica Goddard
  * Author URI: https://github.com/alleyinteractive/wp-search-by-url
  * Requires at least: 6.5
- * Requires PHP: 8.2
+ * Requires PHP: 8.3
  * Tested up to: 7.1
  *
  * Text Domain: wp-search-by-url
